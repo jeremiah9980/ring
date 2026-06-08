@@ -16,7 +16,7 @@
     "@homebridge/camera-utils": "^3.0.0",
     "@homebridge/plugin-ui-utils": "^2.0.2",
     "ring-client-api": "14.0.1",
-    "werift": "0.22.1"
+    "werift": "0.22.9"
   },
   "devDependencies": {
     "concurrently": "^9.1.2",
